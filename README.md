@@ -1,6 +1,7 @@
 # Grothendieck's Standard Conjectures, Full Tate, and Beilinson's Conjecture for Generalized Kummer Varieties, Moduli Spaces of Vector Bundles, and Abelian-Motive Varieties in Positive Characteristic
 
 **Author:** Minh Khoa Pham (`Independent researcher`) · **License:** CC BY 4.0  
+**Preprint:** [`hexagon:2612.05279v1`](https://hexagonmath.org/abs/2612.05279)  
 **Companion Trilogy Papers:**  
 - Part I ($d \le 3$ & $1$-cycles): [`hexagon:2612.04925v1`](https://hexagonmath.org/abs/2612.04925) ([`tate-charp-threefolds`](https://github.com/robertkohahimn/tate-charp-threefolds))  
 - Part II (Uniruled 4-folds, Fano 5-folds, Cubic 4/6-folds, Debarre–Voisin 20-folds): [`hexagon:2612.05009v1`](https://hexagonmath.org/abs/2612.05009) ([`higher-dim-tate-charp`](https://github.com/robertkohahimn/higher-dim-tate-charp))
