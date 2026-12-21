@@ -6,6 +6,7 @@
 \usepackage{amsmath,amssymb,amsthm,mathtools}
 \usepackage{mathrsfs}
 \usepackage{booktabs}
+\usepackage{graphicx}
 \usepackage{enumitem}
 \usepackage{microtype}
 \usepackage[hidelinks]{hyperref}
@@ -36,6 +37,7 @@
 \newcommand{\AAA}{\mathcal{A}}
 \newcommand{\CCC}{\mathcal{C}}
 \newcommand{\EEE}{\mathcal{E}}
+\newcommand{\FFF}{\mathcal{F}}
 \newcommand{\LLL}{\mathcal{L}}
 \newcommand{\MMM}{\mathcal{M}}
 \newcommand{\SSS}{\mathcal{S}}
@@ -616,7 +618,7 @@ upstream dependencies established in this paper.
 \centering
 \caption{Summary of flagship geometric families, dimensions, characteristic hypotheses, polarizations, and upstream inputs.}
 \label{tab:summary}
-\scriptsize
+\resizebox{\textwidth}{!}{%
 \begin{tabular}{@{}llllll@{}}
 \toprule
 Variety $X/K$ & $\dim X$ & Char.\ $p$ & $\Hdg_{\homrel}$ Pol.\ & Upstream Hyp. & Package \\
@@ -633,7 +635,8 @@ $S^{[n]}$ ($p_g(S_\eta)=0$) & $2n$ & Good reduction $p$ & Liftable $L$ & \textup
 $X_{2,2} \subset \PP^{2g+1}$ & $2g-1$ & $p \neq 2$ & All ample $L$ & \textup{(AbTate)} & Full (incl.\ $\rat=\num$) \\
 $X_3$; $X_3^m$, $F(X_3)^{[n]}$ & $3$; $3m, 2n$ & All $p > 0$ & All ($X_3$); lift. & \textup{(AbTate)} & Full (incl.\ $\rat=\num$) \\
 \bottomrule
-\end{tabular}
+\end{tabular}%
+}
 \end{table}
 
 
