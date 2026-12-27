@@ -640,8 +640,8 @@ theorem inAbMot_pow (U : VarietyUniverse) {X : U.Var} (hX : InAbMot U X) :
 
 /-- Package of Grothendieck Standard Conjectures and finite-field arithmetic conjectures.
     Faithfully distinguishes:
-    - `ConjHdgLift` (Hodge Standard Conjecture for liftable / small-epsilon polarizations) vs.
-      `ConjHdgAll` (all ample polarizations, e.g., Picard rank 1 or individually liftable ample cones);
+    - `ConjHdgLift` (Hodge Standard Conjecture for compatibly liftable / small-epsilon polarizations) vs.
+      `ConjHdgAll` (all ample polarizations, e.g., Picard rank 1 or ample cones that are all compatibly liftable);
     - `InAbMot` (Chow abelian motives, yielding Kimura + Beilinson + Smash-Nilpotence) vs.
       `HomAbMot` (homological abelian motives, e.g., general supersingular K3s and `(KSQuad)` K3s);
     - `KunnethSurj` vs. `LiftableAbMot` guards on products (exotic-cycle discipline). -/
@@ -683,7 +683,7 @@ structure StdConjSystem (U : VarietyUniverse) where
   spectral_transfer_Hdg : AbTate → ∀ X, LiftableAbMot X → ConjHdgLift X
   hdg_all_of_allAmpleLiftable : ∀ X, AllAmpleLiftable X → ConjHdgLift X → ConjHdgAll X
   hdg_lift_of_all : ∀ X, ConjHdgAll X → ConjHdgLift X
-  -- Non-liftable stability (Proposition 3.3, faithful exotic-cycle and L_eps guards)
+  -- Non-liftable stability (Proposition 3.4, faithful exotic-cycle and L_eps guards)
   hdg_prod_kunneth : ∀ X Y, KunnethSurj X Y → ConjHdgLift X → ConjHdgLift Y → ConjHdgLift (U.prod X Y)
   hdg_prod_liftable : AbTate → ∀ X Y, LiftableAbMot X → LiftableAbMot Y → ConjHdgLift (U.prod X Y)
   hdg_projBundle : ∀ X e, ConjHdgLift X → ConjHdgLift (U.projBundle X e)
@@ -760,7 +760,7 @@ theorem master_theorem_all_ample_polarizations {U : VarietyUniverse} (S : StdCon
   exact ⟨S.hdg_all_of_allAmpleLiftable X hAllAmp hM.2.2.2.2.1,
          hM.2.1, hM.2.2.2.2.2.2.2.2.1⟩
 
-/-- Non-Liftable Stability Closure (Prop. 3.3(1)(a)): products with Künneth surjectivity
+/-- Non-Liftable Stability Closure (Prop. 3.4(1)(a)): products with Künneth surjectivity
     (e.g., `X × P^e` or supersingular K3 factor) satisfy `ConjHdgLift` + Engine 1. -/
 theorem stability_product_kunneth {U : VarietyUniverse} (S : StdConjSystem U)
     (hAb : S.AbTate) {X Y : U.Var}
@@ -773,7 +773,7 @@ theorem stability_product_kunneth {U : VarietyUniverse} (S : StdConjSystem U)
          (master_engine_1_arbitrary_field S hAb hXY).2.1,
          (master_engine_1_finite_field S hAb hXY).2.2.2.1⟩
 
-/-- Liftable Product Stability Closure (Prop. 3.3(1)(b)): products of liftable abelian-motive
+/-- Liftable Product Stability Closure (Prop. 3.4(1)(b)): products of compatibly liftable abelian-motive
     varieties satisfy `ConjHdgLift` (handling all exotic cycles) + Engine 1. -/
 theorem stability_product_liftable {U : VarietyUniverse} (S : StdConjSystem U)
     (hAb : S.AbTate) {X Y : U.Var}
