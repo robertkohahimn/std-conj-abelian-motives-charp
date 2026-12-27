@@ -795,7 +795,7 @@ theorem stability_projBundle {U : VarietyUniverse} (S : StdConjSystem U)
          (master_engine_1_arbitrary_field S hAb hPE).2.2.1,
          (master_engine_1_finite_field S hAb hPE).2.2.2.2⟩
 
-/-- Non-Liftable Stability Closure: smooth blow-ups `Bl_Z(X) → X` (for `L_{ε_0}`). -/
+/-- Non-Liftable Stability Closure: smooth blow-ups `Bl_Z(X) → X` (codim `c ≥ 2`, with `L_Z = L_X|_Z`, for `L_{ε_0}`). -/
 theorem stability_blowUp {U : VarietyUniverse} (S : StdConjSystem U)
     (hAb : S.AbTate) {X Z : U.Var}
     (hX : InAbMot U X) (hZ : InAbMot U Z)
@@ -962,8 +962,10 @@ theorem gl_operator_target_degree (m s : Int) :
 
 /-- K3 / `p_g = 0` surface Hilbert scheme liftability wrapper:
     if a surface `S` lifts smoothly with abelian Chow motive over `η̄` (e.g., from `BlochSurf`
-    for `p_g = 0`, or Kummer / Shioda-Inose K3s), then every `S^[n]` inherits all conjectures
-    (with `ConjHdgLift` for liftable polarizations) from `master_theorem_all_conjectures`. -/
+    for `p_g = 0`, Kummer K3s, or char-0 good reductions of Shioda-Inose K3s; and similarly for
+    char-p Kummer-sandwich Shioda-Inose K3s via special-fiber finite cover + Charles-Markman),
+    then every `S^[n]` inherits all conjectures (with `ConjHdgLift` for liftable polarizations)
+    from `master_theorem_all_conjectures`. -/
 theorem surface_hilb_full_package {U : VarietyUniverse} (S : StdConjSystem U)
     (hAb : S.AbTate)
     (hilbSurf : U.Var → Nat → U.Var)

@@ -94,7 +94,7 @@
 
 \author{Minh Khoa Pham}
 \address{Independent researcher}
-\date{December 21, 2026}
+\date{December 27, 2026}
 
 \subjclass[2020]{Primary 14C25, 14C15; Secondary 14F20, 14F30, 14J42, 14D20, 14K05, 14G15}
 \keywords{Grothendieck standard conjectures, Hodge standard conjecture, Tate conjecture,
@@ -145,21 +145,27 @@ and~\cite{Pham2026TateHigherDim} (\texttt{hexagon:2612.05009v1}).
   twists, Lefschetz shifts, and algebraic correspondences, and pair spectral transfer directly
   with abelian-variety targets under Hypothesis~\textup{(AbTate)}. Consequently, whenever a
   polarized smooth projective scheme $(\XXX, \LLL_X)/R$ over a mixed-characteristic discrete
-  valuation ring admits a split Chow-motive (or homological-motive) embedding into
-  good-reduction abelian schemes (or schemes satisfying $B$ and $\Hdg_{\homrel}$ on the
-  special fiber), the comparison operator $T_\eta = Q_{X,\eta}^{-1} \circ \widetilde{Q}_{Y,\eta}$
-  has strictly positive real spectrum on all of $H^{2r}(\XXX_\CC)$, and its real polynomial
-  inverse square root $P(T_s)$ transfers Grothendieck's \emph{Hodge Standard Conjecture
-  $\Hdg_{\homrel}(\XXX_s, \LLL_{X, s})$} to the special fiber in every codimension for the
-  lifted polarization $\LLL_{X, s}$ (and hence for every \emph{compatibly liftable} ample
-  divisor~$L$, i.e.\ one lifting to a relative ample divisor on a smooth projective
-  mixed-characteristic model compatible with the split motive lifting of
+  valuation ring admits a split Chow-motive (or homological-motive) embedding over~$\bar{\eta}$
+  into polarized smooth projective $R$-schemes $(\YYY_j, \LLL_{Y_j})/R$ such that the generic
+  fibers satisfy the Lefschetz Standard Conjecture $B(\XXX_{\bar{\eta}})$ and
+  $B(\YYY_{j, \bar{\eta}})$ (automatic when each $\YYY_j$ is a good-reduction abelian scheme
+  or has abelian homological motive) and the geometric special fibers satisfy $B(\YYY_{j, \bar{s}})$
+  and $\Hdg_{\homrel}(\YYY_{j, \bar{s}}, \LLL_{Y_j, \bar{s}})$ (equivalently, over every
+  finite extension of the residue field; automatic for good-reduction abelian schemes under
+  Hypothesis~\textup{(AbTate)}), the comparison operator
+  $T_\eta = Q_{X,\eta}^{-1} \circ \widetilde{Q}_{Y,\eta}$ has strictly positive real spectrum
+  on all of $H^{2r}(\XXX_\CC)$, and its real polynomial inverse square root $P(T_s)$ transfers
+  Grothendieck's \emph{Hodge Standard Conjecture $\Hdg_{\homrel}(\XXX_s, \LLL_{X, s})$}
+  (indeed $\Hdg_{\homrel}(\XXX_{\bar{s}}, \LLL_{X, \bar{s}})$) to the special fiber in every
+  codimension for the lifted polarization $\LLL_{X, s}$ (and hence for every \emph{compatibly
+  liftable} ample divisor~$L$, i.e.\ one lifting to a relative ample divisor on a smooth
+  projective mixed-characteristic model compatible with the split motive lifting of
   Theorem~\ref{thm:engine2}). We pair this with a non-liftable $\varepsilon \to 0^+$ stability
   theorem (closely related for blow-ups to Ito's rescaling argument~\cite{Ito2005}) for
   products, finite surjective morphisms, projective bundles $\PP(E)$ (for
   $L_{\varepsilon_0} = \pi^* L_X + \varepsilon_0 \xi$, $0 < \varepsilon_0 \ll 1$), and smooth
-  blow-ups $\Bl_Z(X)$ (for $L_{\varepsilon_0} = \pi^* L_X - \varepsilon_0 E$,
-  $0 < \varepsilon_0 \ll 1$).
+  blow-ups $\Bl_Z(X)$ (of codimension $c \ge 2$ with $L_Z = L_X|_Z$, for
+  $L_{\varepsilon_0} = \pi^* L_X - \varepsilon_0 E$, $0 < \varepsilon_0 \ll 1$).
 \end{enumerate}
 Applying both engines via mixed-characteristic lifting and Fulton specialization settles all
 four Grothendieck Standard Conjectures ($A, B, C, D$, and $\Hdg_{\homrel}$ for compatibly
@@ -179,9 +185,11 @@ as $\rho = 1$) and $M_C(r, d)$ (compatibly liftable ample~$L$) on smooth curves 
 $g \ge 2$ of arbitrary coprime rank and degree (dimension $(r^2 - 1)(g - 1)$, \emph{all}
 $p > 0$ including $p = 2, 3$ and $p \mid r$);
 \textup{(iii)} all Hilbert schemes $S^{[n]}$ (dimension $2n$) and powers $S^m$ of Kummer K3
-surfaces ($p \neq 2$), Shioda--Inose K3 surfaces ($p \neq 2$, or good reductions from
-characteristic~$0$), unirational supersingular K3 surfaces ($p = 2$, $\sigma \le 6$ for
-$p = 3$, $\sigma \le 9$ for $p \ge 5$), good reductions of \emph{all} smooth projective
+surfaces ($p \neq 2$), Shioda--Inose Kummer-sandwich K3 surfaces ($p \neq 2$, i.e.\ minimal
+resolutions of quotients of Kummer surfaces by Nikulin involutions, or good reductions of
+characteristic-$0$ Shioda--Inose K3 surfaces in any $p > 0$), unirational supersingular K3
+surfaces ($p = 2$, and Artin invariant $\sigma \le 9$ in odd~$p$---in particular $\sigma \le 9$
+for $p \ge 5$---by Haitao Zou~\cite[Theorem~A]{Zou26}), good reductions of \emph{all} smooth projective
 complex surfaces with $p_g = 0$ (under Hypothesis~\textup{(Bloch)}~\cite{OpenAI040}), and the
 full homological and arithmetic package ($A, B, C, D$, compatibly liftable $\Hdg_{\homrel}$,
 finite-field Tate, Frobenius semisimplicity, and Milne's formula, plus $D_{\cris}$ over
@@ -202,7 +210,7 @@ formalization ($84$ proved theorems, standard axioms only).
 
 
 % =============================================================================
-\section{Introduction and Main Results}\label{sec:intro}
+\section{Introduction and Main Results}
 % =============================================================================
 
 \subsection{Context and the Positive-Characteristic Algebraic Cycles Trilogy}
@@ -245,12 +253,12 @@ arbitrary-Hodge-level spectral-transfer engine for $\Hdg(X, L)$}
 entire rigid tensor subcategory of abelian motives and into four flagship geometric families
 of arbitrary dimension and arbitrary Hodge level in positive characteristic.
 
-\subsection{Transparent Hypothesis Discipline}\label{subsec:hypotheses}
+\subsection{Transparent Hypothesis Discipline}
 To keep every theorem simultaneously a permanent, self-contained conditional reduction and an
 unconditional consequence of the cited 2026 breakthroughs, we isolate our upstream inputs as
 explicit modular hypotheses and record the exact dependencies of every main result.
 
-\begin{hypothesis}[Abelian Tate and Hodge Standard Conjecture, \textup{(AbTate)}]\label{hyp:AbTate}
+\begin{hypothesis}[Abelian Tate and Hodge Standard Conjecture, \textup{(AbTate)}]
 For every abelian variety $A$ over a finite field $\FF_q$ of characteristic $p > 0$:
 \begin{enumerate}[label=\textup{(\alph*)}]
   \item For every prime $\ell \neq p$ and every $0 \le r \le \dim A$, the $\ell$-adic cycle
@@ -289,7 +297,7 @@ Conjectures over arbitrary fields, while~\textup{(b)} is used only for crystalli
 crystalline~$D$, and Milne's formula at the $p$-primary factor.
 \end{remark}
 
-\begin{hypothesis}[Divisorial Tate and $H^2(1)$ Semisimplicity, \textup{(DivTate)}]\label{hyp:DivTate}
+\begin{hypothesis}[Divisorial Tate and $H^2(1)$ Semisimplicity, \textup{(DivTate)}]
 For every smooth projective variety $X$ over a finitely generated field $K$ of characteristic
 $p > 0$ and every prime $\ell \neq p$, the divisorial cycle class map
 $\NS(X) \otimes_\ZZ \QQ_\ell \twoheadrightarrow H^2_{\et}(X_{\bar{K}}, \QQ_\ell(1))^{G_K}$
@@ -303,13 +311,13 @@ we invoke it here only in remarks comparing our abelian-motive boundary with the
 non-abelian-motive K3 and coniveau-$1$ regimes. Two additional characteristic-$0$ hypotheses
 are needed strictly for the specialized K3 and $p_g = 0$ surface families in Section~\ref{sec:surfaces}:
 
-\begin{hypothesis}[Bloch's Conjecture for Complex Surfaces with $p_g = 0$, \textup{(Bloch)}]\label{hyp:Bloch}
+\begin{hypothesis}[Bloch's Conjecture for Complex Surfaces with $p_g = 0$, \textup{(Bloch)}]
 For every smooth projective complex surface $S/\CC$ with geometric genus $p_g(S) = 0$, the
 Albanese kernel of degree-$0$ zero-cycles vanishes:
 $\CH_0(S)^0 \xrightarrow{\sim} \Alb(S)(\CC)$.
 \end{hypothesis}
 
-\begin{hypothesis}[Algebraic Kuga--Satake on the Quadratic Locus, \textup{(KSQuad)}]\label{hyp:KSQuad}
+\begin{hypothesis}[Algebraic Kuga--Satake on the Quadratic Locus, \textup{(KSQuad)}]
 For every complex projective K3 surface $S/\CC$ whose rational transcendental lattice $T(S)_\QQ$
 embeds isometrically into $U_\QQ^{\oplus 2} \perp \langle -1 \rangle^{\oplus 4}$ \textup{(}in
 particular, every ample $P$-polarized K3 surface for $P = U \oplus D_8(-1) \oplus D_4(-1)$\textup{)},
@@ -322,7 +330,7 @@ Hypothesis~\textup{(Bloch)} was proved unconditionally in OpenAI's September~24,
 preprint~\cite{OpenAI040}, and Hypothesis~\textup{(KSQuad)} in OpenAI's September~30, 2026
 preprint~\cite{OpenAIKS26}.
 
-\subsection{Conventions on Motives and Standard Conjectures}\label{subsec:conventions}
+\subsection{Conventions on Motives and Standard Conjectures}
 For a field $k$, let $\CHM(k)_\QQ$ denote the rigid pseudo-abelian tensor category of pure
 homological-covariant/contravariant rational Chow motives over~$k$ (we follow the
 contravariant convention of Scholl and Andr\'e~\cite{Andre2004}, in which
@@ -331,7 +339,7 @@ $h(X \times Y) \cong h(X) \otimes h(Y)$). For a fixed prime $\ell \neq \operator
 let $\Mot^{\homrel}_\ell(k)$ and $\Mot^{\num}(k)$ denote the corresponding categories of
 homological ($\ell$-adic) and numerical motives over~$k$.
 
-\begin{definition}[Abelian-Motive Varieties]\label{def:ab-mot}
+\begin{definition}[Abelian-Motive Varieties]
 Let $k$ be a field with algebraic closure $\bar{k}$. The \emph{subcategory of abelian Chow
 motives} $\CHM_{\ab}(\bar{k})_\QQ \subset \CHM(\bar{k})_\QQ$ is the smallest full, strict,
 pseudo-abelian, rigid tensor subcategory containing $h(A)$ for all abelian varieties
@@ -365,7 +373,7 @@ Grothendieck's four Standard Conjectures~\cite{Grothendieck1969,Kleiman1968,Klei
   (When $D(X, \ell)$ holds, $\Hdg_{\homrel}(X, L)$ is equivalent to $\Hdg_{\num}(X, L)$.)
 \end{itemize}
 
-\subsection{Statement of Main Results}\label{subsec:main-results}
+\subsection{Statement of Main Results}
 Our first main theorem is the general abelian-motive closure and Frobenius-nilpotence engine.
 
 \begin{theorem}[Master Engine~1: Abelian-Motive Closure and Beilinson's Conjecture]\label{thm:engine1}
@@ -396,7 +404,7 @@ $h(X_{\bar{K}}) \in \CHM_{\ab}(\bar{K})_\QQ$.
     $K/\FF_p$ is any algebraic extension \textup{(}in particular, $K = \FF_q$ or
     $K = \overline{\FF}_p$\textup{)}. Then for every $m \ge 1$ and every $0 \le r \le md$,
     the canonical cycle maps are isomorphisms:
-    \begin{equation}\label{eq:beilinson-iso}
+    \begin{equation}
       \CH^r(X^m)_\QQ \;\xrightarrow{\;\sim\;}\; A^r_{\homrel, \ell}(X^m)_\QQ
       \;\xrightarrow{\;\sim\;}\; A^r_{\num}(X^m)_\QQ.
     \end{equation}
@@ -427,9 +435,12 @@ Let $R$ be a mixed-characteristic discrete valuation ring with fraction field~$\
 characteristic~$0$ and residue field~$s$ of characteristic $p > 0$. Let $(\XXX, \LLL_X)/R$ be a
 polarized smooth projective $R$-scheme of relative dimension~$d$, and let
 $(\YYY_j, \LLL_{Y_j})/R$ \textup{(}$j = 1, \dots, N$\textup{)} be polarized smooth projective
-$R$-schemes whose special fibers $\YYY_{j, s}$ satisfy Grothendieck's Standard Conjectures
-$B(\YYY_{j, s})$ and $\Hdg_{\homrel}(\YYY_{j, s}, \LLL_{Y_j, s})$. Suppose that over
-$\bar{\eta}$ there exists a split monomorphism in $\Mot^{\homrel}_\ell(\bar{\eta})$
+$R$-schemes whose geometric special fibers $\YYY_{j, \bar{s}}$ satisfy Grothendieck's Standard
+Conjectures $B(\YYY_{j, \bar{s}})$ and $\Hdg_{\homrel}(\YYY_{j, \bar{s}}, \LLL_{Y_j, \bar{s}})$
+\textup{(}equivalently, $B(\YYY_{j, s'})$ and $\Hdg_{\homrel}(\YYY_{j, s'}, \LLL_{Y_j, s'})$
+hold over every finite extension $s'/s$ of the residue field; both are automatic whenever each
+$\YYY_j$ is a good-reduction abelian scheme under Hypothesis~\textup{(AbTate)}\textup{)}.
+Suppose that over $\bar{\eta}$ there exists a split monomorphism in $\Mot^{\homrel}_\ell(\bar{\eta})$
 \textup{(}in particular, any split monomorphism in $\CHM(\bar{\eta})_\QQ$\textup{)},
 \begin{equation}\label{eq:split-mono-intro}
   \Gamma_\eta = (\Gamma_{1,\eta}, \dots, \Gamma_{N,\eta}) :
@@ -438,16 +449,20 @@ $\bar{\eta}$ there exists a split monomorphism in $\Mot^{\homrel}_\ell(\bar{\eta
   \qquad \Psi_\eta \circ \Gamma_\eta = \id_{h_{\homrel}(\XXX_{\bar{\eta}})},
 \end{equation}
 with integers $c_j \in \ZZ$, and suppose that $B(\XXX_{\bar{\eta}})$ and $B(\YYY_{j,\bar{\eta}})$
-hold \textup{(}which is automatic whenever each $\YYY_j$ is an abelian scheme or has abelian
-homological motive\textup{)}. Then $B(\XXX_s)$, $D(\XXX_s, \ell)$, and Grothendieck's Hodge
-Standard Conjecture $\Hdg_{\homrel}(\XXX_s, \LLL_{X, s})$ hold in \emph{every} codimension
-$0 \le r \le d/2$ for the lifted ample polarization $\LLL_{X, s}$. More generally, calling an
-ample divisor~$L$ on a smooth projective variety $X/K$ \emph{compatibly liftable} \textup{(}in
-the sense of Theorem~\ref{thm:engine2}\textup{)} if $(X_{\bar{K}}, L)$ lifts to a polarized
-smooth projective $R$-scheme $(\XXX, \LLL_X)/R$ over a mixed-characteristic DVR~$R$ admitting
-polarized smooth projective $R$-schemes $(\YYY_j, \LLL_{Y_j})/R$ and a split
-monomorphism~\eqref{eq:split-mono-intro} satisfying all hypotheses above, $\Hdg_{\homrel}(X, L)$
-holds in every codimension for every compatibly liftable ample polarization~$L$ on~$X$.
+hold \textup{(}which is automatic whenever each $\YYY_{j,\bar{\eta}}$ is an abelian variety or
+has abelian homological motive, since then $\XXX_{\bar{\eta}}$ also has abelian homological
+motive and hence satisfies~$B$ in characteristic~$0$\textup{)}. Then $B(\XXX_s)$,
+$D(\XXX_s, \ell)$, and Grothendieck's Hodge Standard Conjecture
+$\Hdg_{\homrel}(\XXX_s, \LLL_{X, s})$ \textup{(}and in fact $B(\XXX_{\bar{s}})$,
+$D(\XXX_{\bar{s}}, \ell)$, and $\Hdg_{\homrel}(\XXX_{\bar{s}}, \LLL_{X, \bar{s}})$\textup{)}
+hold in \emph{every} codimension $0 \le r \le d/2$ for the lifted ample polarization
+$\LLL_{X, s}$. More generally, calling an ample divisor~$L$ on a smooth projective variety
+$X/K$ \emph{compatibly liftable} \textup{(}in the sense of Theorem~\ref{thm:engine2}\textup{)}
+if $(X_{\bar{K}}, L)$ lifts to a polarized smooth projective $R$-scheme $(\XXX, \LLL_X)/R$
+over a mixed-characteristic DVR~$R$ admitting polarized smooth projective $R$-schemes
+$(\YYY_j, \LLL_{Y_j})/R$ and a split monomorphism~\eqref{eq:split-mono-intro} satisfying all
+hypotheses above, $\Hdg_{\homrel}(X, L)$ holds in every codimension for every compatibly
+liftable ample polarization~$L$ on~$X$.
 \end{theorem}
 
 \begin{remark}[Methodological comparison with Vincent Liu~\cite{Liu2026AlienIV}]
@@ -566,12 +581,17 @@ Let $K$ be an arbitrary field of characteristic $p > 0$, and let $n \ge 1$.
   \item \emph{Abelian-motive K3 surfaces:} Assume Hypothesis~\textup{(AbTate)}. Let $S/K$ be a
   K3 surface.
   \begin{enumerate}[label=\textup{(\alph*)}]
-    \item If $S$ is a Kummer K3 surface \textup{(}$p \neq 2$\textup{)}, a Shioda--Inose K3
-    surface \textup{(}$p \neq 2$, or the good reduction of a characteristic-$0$ Shioda--Inose
-    K3 surface in any $p > 0$\textup{)}, or a \emph{unirational} supersingular K3 surface
-    \textup{(}in particular, every supersingular K3 surface for $p = 2$~\cite{RudakovShafarevich1978},
-    Artin invariant $\sigma \le 6$ for $p = 3$, and $\sigma \le 9$ for $p \ge 5$;
-    cf.\ Bragg--Lieblich~\cite{BraggLieblich2022}\textup{)}, then $S$, every power $S^m$, and
+    \item If $S$ is a Kummer K3 surface \textup{(}$p \neq 2$\textup{)}, a Shioda--Inose
+    Kummer-sandwich K3 surface \textup{(}meaning either $p \neq 2$ and $S_{\bar{K}}$ is the
+    minimal resolution of $\Kum_1(A_{\bar{K}})/\tau$ for a Nikulin involution $\tau$ on a
+    Kummer K3 surface $\Kum_1(A_{\bar{K}})$, or $S$ is the good reduction of a
+    characteristic-$0$ Shioda--Inose K3 surface in any $p > 0$\textup{)}, or a
+    \emph{unirational} supersingular K3 surface \textup{(}in particular, every supersingular K3
+    surface for $p = 2$~\cite{RudakovShafarevich1978}, and every supersingular K3 surface of
+    Artin invariant $\sigma \le 9$ in odd characteristic---including $\sigma \le 6$ for $p = 3$
+    and $\sigma \le 9$ for $p \ge 5$---proved by Haitao Zou~\cite[Theorem~A]{Zou26} after
+    Bragg--Lieblich~\cite{BraggLieblich2022} identified a gap in the earlier argument
+    of~\cite{Liedtke2015}\textup{)}, then $S$, every power $S^m$, and
     every Hilbert scheme $S^{[n]}$ \textup{(}dimension $2n$\textup{)} satisfy the Full
     Standard-Conjecture and Arithmetic Package \textup{(}with $\Hdg_{\homrel}$ for all
     compatibly liftable ample divisors~$L$ in the sense of Theorem~\ref{thm:engine2}, and all
@@ -627,6 +647,7 @@ $p > 0$.
     \item every projective bundle $\PP(E) \to X$ \textup{(}with $\Hdg_{\homrel}$ for all
     $L_{\varepsilon_0} = \pi^* L_X + \varepsilon_0 \xi$, $0 < \varepsilon_0 \ll 1$\textup{)},
     \item every smooth blow-up $\Bl_Z(X) \to X$ along a smooth closed subvariety $Z \subset X$
+    of pure codimension $c \ge 2$ with $L_Z = L_X|_Z$
     \textup{(}with $\Hdg_{\homrel}$ for all $L_{\varepsilon_0} = \pi^* L_X - \varepsilon_0 E$,
     $0 < \varepsilon_0 \ll 1$\textup{)},
     \item every smooth finite quotient $W = X/G$ \textup{(}with $\Hdg_{\homrel}(W, L)$ for
@@ -643,7 +664,7 @@ $p > 0$.
 \end{enumerate}
 \end{theorem}
 
-\subsection{Comparison with Recent Literature}\label{subsec:literature}
+\subsection{Comparison with Recent Literature}
 Beyond~\cite{OpenAI032,OpenAI001,Milne2026} (abelian and Shimura varieties) and Vincent
 Liu~\cite{Liu2026AlienIV} (spectral transfer of positivity for general primitive
 targets~\cite[Theorem~8.4]{Liu2026AlienIV} and degrees below the
@@ -703,8 +724,8 @@ $\Kum_n(A)$ ($n \ge 1$) & $2n$ & $p \nmid (n+1)$ (sharp) & All ample $L$ & \text
 $\Hilb^n(A)$ ($n \ge 1$) & $2n$ & All $p > 0$ & Compat.\ lift.\ $L$ & \textup{(AbTate)} & Full (incl.\ $\rat=\num$) \\
 $M_C(r, \LLL)$ ($\gcd(r,d)=1$) & $(r^2-1)(g-1)$ & All $p > 0$ (incl.\ $p \mid r$) & All ample $L$ & \textup{(AbTate)} & Full (incl.\ $\rat=\num$) \\
 $M_C(r, d)$ ($\gcd(r,d)=1$) & $r^2(g-1)+1$ & All $p > 0$ (incl.\ $p \mid r$) & Compat.\ lift.\ $L$ & \textup{(AbTate)} & Full (incl.\ $\rat=\num$) \\
-$S^{[n]}$ (Kummer / SI K3) & $2n$ & $p \neq 2$ (or good red.) & Compat.\ lift.\ $L$ & \textup{(AbTate)} & Full (incl.\ $\rat=\num$) \\
-$S^{[n]}$ (unirat.\ ss K3) & $2n$ & $p=2$; $\sigma \le 6$ ($p=3$), $\le 9$ ($p \ge 5$) & Compat.\ lift.\ $L$ & Uncond.\ (Tate) & Full (incl.\ $\rat=\num$) \\
+$S^{[n]}$ (Kummer / SI-sandwich K3) & $2n$ & $p \neq 2$ (or good red.) & Compat.\ lift.\ $L$ & \textup{(AbTate)} & Full (incl.\ $\rat=\num$) \\
+$S^{[n]}$ (unirat.\ ss K3) & $2n$ & $p=2$; $\sigma \le 9$ (odd $p$, \cite{Zou26}) & Compat.\ lift.\ $L$ & Uncond.\ (Tate) & Full (incl.\ $\rat=\num$) \\
 $S^{[n]}$ (all ss K3, incl.\ $\sigma=10$) & $2n$ & All $p > 0$ & Compat.\ lift.\ $L$ & Unconditional & Homological + Arith. \\
 $S^{[n]}$ (quad.\ KS K3) & $2n$ & Good reduction $p$ & Compat.\ lift.\ $L$ & \textup{(AbTate)+(KSQuad)} & Homological + Arith. \\
 $S^{[n]}$ ($p_g(S_\eta)=0$) & $2n$ & Good reduction $p$ & Compat.\ lift.\ $L$ & \textup{(AbTate)+(Bloch)} & Full (incl.\ $\rat=\num$) \\
@@ -717,7 +738,7 @@ $X_3$; $X_3^m$, $F(X_3)^{[n]}$ & $3$; $3m, 2n$ & All $p > 0$ & All ($X_3$); comp
 
 
 % =============================================================================
-\section{Master Engine 1: Abelian-Motive Closure and Beilinson's Conjecture}\label{sec:engine1}
+\section{Master Engine 1: Abelian-Motive Closure and Beilinson's Conjecture}
 % =============================================================================
 
 In this section we prove Theorem~\ref{thm:engine1} in four self-contained steps. Special care
@@ -727,7 +748,7 @@ transcendental and imperfect) fields~$K$, and \textup{(ii)} verifying every comm
 cycle-level identity in the Frobenius-nilpotence proof of Beilinson's conjecture
 $\CH^r(X)_\QQ \xrightarrow{\sim} A^r_{\num}(X)_\QQ$ over $\FF_q$ and $\overline{\FF}_p$.
 
-\subsection{Step 1: Standard Conjecture $D(A, \ell)$ and $\Hdg_{\homrel}(A)$ over Arbitrary Fields}\label{subsec:step1-ab}
+\subsection{Step 1: Standard Conjecture \texorpdfstring{$D(A, \ell)$}{D(A, l)} and \texorpdfstring{$\Hdg_{\homrel}(A)$}{Hdg(A)} over Arbitrary Fields}
 
 \begin{proposition}[Abelian varieties over arbitrary characteristic-$p$ fields]\label{prop:ab-arbitrary-field}
 Assume Hypothesis~\textup{(AbTate)}\textup{(a),(c)}. Let $A$ be an abelian variety of
@@ -818,7 +839,7 @@ isometric embedding preserving primitivity, immediately descending both $\Hdg_{\
 and $D(A, \ell)$ to~$K$.
 \end{proof}
 
-\subsection{Step 2: Direct-Summand Closure, Jannsen Semisimplicity, and Imperfect-Field Descent}\label{subsec:step2-closure}
+\subsection{Step 2: Direct-Summand Closure, Jannsen Semisimplicity, and Imperfect-Field Descent}
 
 \begin{proposition}[Standard Conjectures $C, D, B, A$ and Kimura finiteness over arbitrary $K$]\label{prop:engine1-arbitrary}
 Assume Hypothesis~\textup{(AbTate)}\textup{(a),(c)}. Let $X/K$ be a smooth projective variety
@@ -974,7 +995,7 @@ Hence $\gamma_K$ is a $K$-rational algebraic cycle representing $\pi_{X, j}$ (in
 $\ell \neq p$) or $\Lambda_{X, L}$, proving $C(X)$, $B(X)$, and $A(X, L)$ over~$K$.
 \end{proof}
 
-\subsection{Step 3: Finite Fields -- Full Tate, Crystalline $D$, Semisimplicity, and Milne's Formula}\label{subsec:step3-finite}
+\subsection{Step 3: Finite Fields -- Full Tate, Crystalline \texorpdfstring{$D$}{D}, Semisimplicity, and Milne's Formula}
 
 \begin{proposition}[Tate, Frobenius semisimplicity, crystalline $D$, and Milne's formula over $\FF_q$]\label{prop:engine1-finite}
 Assume Hypothesis~\textup{(AbTate)}. Let $X/\FF_q$ be a smooth projective variety of pure
@@ -1089,7 +1110,7 @@ Let $X$ be a smooth projective variety of pure dimension~$d$ over a finite field
 let $F : X \to X$ be the $q$-power absolute Frobenius morphism \textup{(}a finite flat
 $\FF_q$-morphism of degree $q^d$\textup{)}. Then for every integer $0 \le k \le d$ and every
 cycle $\alpha \in \CH^k(X)_\QQ$:
-\begin{equation}\label{eq:frob-exact}
+\begin{equation}
   F^*(\alpha) \;=\; q^k \alpha
   \qquad\text{and}\qquad
   F_*(\alpha) \;=\; q^{d-k} \alpha
@@ -1261,7 +1282,7 @@ require the stronger Chow-motive condition $h(X_{\bar{K}}) \in \CHM_{\ab}(\bar{K
 In this section we prove Theorem~\ref{thm:engine2} and its non-liftable stability companion
 Proposition~\ref{prop:nonliftable-stability}.
 
-\subsection{Universal $(p - q)$-Sign Invariance of the Full Grothendieck--Lefschetz Form}\label{subsec:gl-form}
+\subsection{Universal \texorpdfstring{$(p - q)$}{(p - q)}-Sign Invariance of the Full Grothendieck--Lefschetz Form}
 
 Let $Z$ be a smooth projective variety of pure dimension~$m$ over an algebraically closed
 field~$k$ equipped with an ample divisor class $L_Z$. Assume the Lefschetz Standard
@@ -1284,7 +1305,7 @@ For $0 \le s \le m$, define the symmetric bilinear pairing
 $Q_{Z, L_Z} : H^{2s}(Z)(s) \times H^{2s}(Z)(s) \to \QQ$ (resp.\ $\QQ_\ell$, or $\RR$ after
 base change to $\RR$) by declaring the Lefschetz summands in~\eqref{eq:hl-decomp} to be
 mutually orthogonal and setting, for $u_k, v_k \in P^{2(s-k)}(Z, L_Z)$,
-\begin{equation}\label{eq:gl-form-def}
+\begin{equation}
   Q_{Z, L_Z}\!\Bigl(\sum_k L_Z^k u_k,\; \sum_k L_Z^k v_k\Bigr)
   \;:=\; \sum_{k = \max(0, 2s - m)}^s (-1)^{s - k}
   \deg_Z\!\bigl(L_Z^{m - 2(s - k)} \cup u_k \cup v_k\bigr).
@@ -1397,7 +1418,7 @@ bidegree $(-c, -c)$, so $\Gamma(H^{p, q}(X)) \subset H^{p - c, q - c}(Y)$, and
 $(p - c) - (r - c) = p - r$.
 \end{proof}
 
-\subsection{Proof of Theorem~\ref{thm:engine2}: Spectral Positivity and Polynomial Inverse Square Root}\label{subsec:proof-engine2}
+\subsection{Proof of Theorem~\ref{thm:engine2}: Spectral Positivity and Polynomial Inverse Square Root}
 
 \begin{proof}[Proof of Theorem~\ref{thm:engine2}]
 Fix any codimension $0 \le r \le d/2$, and fix a prime $\ell \neq p$.
@@ -1406,13 +1427,20 @@ Fix any codimension $0 \le r \le d/2$, and fix a prime $\ell \neq p$.
 The split monomorphism $\Gamma_\eta = (\Gamma_{1,\eta}, \dots, \Gamma_{N,\eta})$ and
 retraction $\Psi_\eta$ in~\eqref{eq:split-mono-intro}, together with the algebraic Lefschetz
 inverses $\Lambda_{X, \eta}$ and $\Lambda_{Y_j, \eta}$ (which exist over $\bar{\eta}$ by
-assumption), are all defined over a finite extension $\eta'/\eta$. Replacing $R$ by the
-localization of the integral closure of $R$ in $\eta'$ at a maximal ideal lying over the
-maximal ideal of~$R$ (a mixed-characteristic DVR with residue field $s'$ finite over~$s$), we
-may assume without loss of generality that $\Gamma_\eta$, $\Psi_\eta$, $\Lambda_{X, \eta}$,
-and all $\Lambda_{Y_j, \eta}$ are defined over $\eta$; once $\Hdg_{\homrel}(\XXX_{s'}, L)$ is
-proved, descent from $s'$ to $s$ is immediate because $P^r_{\homrel}(\XXX_s, L)_\QQ
-\hookrightarrow P^r_{\homrel}(\XXX_{s'}, L)_\QQ$ is an isometric embedding.
+the generic-fiber Lefschetz hypotheses $B(\XXX_{\bar{\eta}})$ and $B(\YYY_{j, \bar{\eta}})$),
+are all defined over a finite extension $\eta'/\eta$. Let $R'$ be the localization of the
+integral closure of $R$ in $\eta'$ at a maximal ideal lying over the maximal ideal of~$R$;
+then $R'$ is a mixed-characteristic DVR with fraction field $\eta'$ and residue field $s'$
+finite over~$s$ (inside a fixed algebraic closure $\bar{s}$). By hypothesis,
+$B(\YYY_{j, \bar{s}})$ and $\Hdg_{\homrel}(\YYY_{j, \bar{s}}, \LLL_{Y_j, \bar{s}})$ hold on
+the geometric special fibers, hence by isometric base-change injectivity
+$P^*_{\homrel}(\YYY_{j, s'}, \LLL_{Y_j, s'})_\QQ \hookrightarrow
+P^*_{\homrel}(\YYY_{j, \bar{s}}, \LLL_{Y_j, \bar{s}})_\QQ$ target positivity
+$\Hdg_{\homrel}(\YYY_{j, s'}, \LLL_{Y_j, s'})$ holds over the enlarged residue field~$s'$ as
+well (and directly over $\bar{s}$). Base-changing $(\XXX, \LLL_X)$ and $(\YYY_j, \LLL_{Y_j})$
+to $R'$ and relabeling $\eta'$ as $\eta$ (while keeping $s' \subset \bar{s}$ for the enlarged
+residue field of~$R'$), all of $\Gamma_\eta$, $\Psi_\eta$, $\Lambda_{X, \eta}$, and
+$\Lambda_{Y_j, \eta}$ are defined over~$\eta$.
 
 Write $L_{X, \eta} := \LLL_{X, \eta}$ and $L_{Y_j, \eta} := \LLL_{Y_j, \eta}$. By
 Definition~\ref{def:gl-form}, the full Grothendieck--Lefschetz pairings induce algebraic
@@ -1429,7 +1457,7 @@ $r - c_j < 0$ or $r - c_j > \dim \YYY_{j, \eta}$). Define the pulled-back algebr
   : h^{2r}_{\homrel}(\XXX_\eta)(r) \;\longrightarrow\; h^{2d - 2r}_{\homrel}(\XXX_\eta)(d - r),
 \]
 and form the algebraic endomorphism
-\begin{equation}\label{eq:T-eta}
+\begin{equation}
   T_\eta \;:=\; Q_{X, \eta}^{-1} \circ \widetilde{Q}_{Y, \eta}
   \;\in\; \End_{\Mot^{\homrel}_\ell(\eta)}\bigl(h^{2r}_{\homrel}(\XXX_\eta)(r)\bigr).
 \end{equation}
@@ -1498,75 +1526,85 @@ polynomial $m(t)$, so
   t P(t)^2 \;\equiv\; 1 \pmod{m(t)} \qquad\text{in }\RR[t].
 \end{equation}
 
-\emph{Step 4 (Fulton specialization to characteristic~$p$ and positivity of $Q_{X, s}$):}
+\emph{Step 4 (Fulton specialization to characteristic~$p$ and positivity of $Q_{X, \bar{s}}$ and $Q_{X, s'}$):}
 By Fulton's specialization homomorphism on Chow groups~\cite[Section~20.3]{Fulton1998},
-specialization over the DVR~$R$ is a ring/composition-preserving functor
-$\spmap : \CHM(\eta)_\QQ \to \CHM(s)_\QQ$, compatible with the smooth-and-proper base-change
+specialization over the DVR~$R'$ is a ring/composition-preserving functor
+$\spmap : \CHM(\eta)_\QQ \to \CHM(s')_\QQ$, compatible with the smooth-and-proper base-change
 isomorphism $\spmap_\ell : H^*_{\et}(\XXX_{\bar{\eta}}, \QQ_\ell) \xrightarrow{\sim}
 H^*_{\et}(\XXX_{\bar{s}}, \QQ_\ell)$ (and likewise for each $\YYY_j$) and with the
-polarization classes $c_1(\LLL_{X, s}) = \spmap_\ell(c_1(\LLL_{X, \eta}))$ and
-$c_1(\LLL_{Y_j, s}) = \spmap_\ell(c_1(\LLL_{Y_j, \eta}))$.
+polarization classes $c_1(\LLL_{X, s'}) = \spmap_\ell(c_1(\LLL_{X, \eta}))$ and
+$c_1(\LLL_{Y_j, s'}) = \spmap_\ell(c_1(\LLL_{Y_j, \eta}))$.
 
 Notice that $\spmap(\Lambda_{X, \eta})$ satisfies the exact same $\mathfrak{sl}_2$-commutation
-relations $[L_{X, s}, \spmap(\Lambda_{X, \eta})] = H$ on $H^*_{\et}(\XXX_{\bar{s}}, \QQ_\ell)$
-as $\Lambda_{X, s}$; by uniqueness of the $\mathfrak{sl}_2$-lowering operator on a graded
-vector space satisfying Hard Lefschetz, $\spmap(\Lambda_{X, \eta}) = \Lambda_{X, s}$ in
-cohomology (hence $B(\XXX_s)$ holds too), and likewise
-$\spmap(\Lambda_{Y_j, \eta}) = \Lambda_{Y_j, s}$. Consequently, writing
-$\Gamma_{j, s} := \spmap(\Gamma_{j, \eta})$, $\Psi_s := \spmap(\Psi_\eta)$, and
-$T_s := \spmap(T_\eta)$, we have:
+relations $[L_{X, s'}, \spmap(\Lambda_{X, \eta})] = H$ on $H^*_{\et}(\XXX_{\bar{s}}, \QQ_\ell)$
+as $\Lambda_{X, s'}$; by uniqueness of the $\mathfrak{sl}_2$-lowering operator on a graded
+vector space satisfying Hard Lefschetz, $\spmap(\Lambda_{X, \eta}) = \Lambda_{X, s'}$ in
+cohomology (hence $B(\XXX_{s'})$ and $B(\XXX_{\bar{s}})$ hold), and likewise
+$\spmap(\Lambda_{Y_j, \eta}) = \Lambda_{Y_j, s'}$. Writing
+$\Gamma_{j, s'} := \spmap(\Gamma_{j, \eta})$, $\Psi_{s'} := \spmap(\Psi_\eta)$, and
+$T_{s'} := \spmap(T_\eta)$, and letting $k_0$ denote either the enlarged residue field~$s'$
+or its algebraic closure~$\bar{s}$ (after base-changing the specialized correspondences from
+$s'$ to $\bar{s}$), we have:
 \begin{enumerate}[label=\textup{(\alph*)}]
-  \item $\Psi_s \circ \Gamma_s = \id_{h_{\homrel}(\XXX_s)}$ in $\Mot^{\homrel}_\ell(s)$
-  (and in $\CHM(s)_\QQ$ whenever~\eqref{eq:split-mono-intro} lifts to Chow motives), so
-  $\Gamma_s : A^r_{\homrel}(\XXX_s)_\RR \hookrightarrow \bigoplus_{j=1}^N
-  A^{r - c_j}_{\homrel}(\YYY_{j, s})_\RR$ is injective;
-  \item $T_s = Q_{X, s}^{-1} \circ \widetilde{Q}_{Y, s}$ on
+  \item $\Psi_{k_0} \circ \Gamma_{k_0} = \id_{h_{\homrel}(\XXX_{k_0})}$ in
+  $\Mot^{\homrel}_\ell(k_0)$ (and in $\CHM(k_0)_\QQ$ whenever~\eqref{eq:split-mono-intro}
+  lifts to Chow motives), so
+  $\Gamma_{k_0} : A^r_{\homrel}(\XXX_{k_0})_\RR \hookrightarrow \bigoplus_{j=1}^N
+  A^{r - c_j}_{\homrel}(\YYY_{j, k_0})_\RR$ is injective;
+  \item $T_{k_0} = Q_{X, k_0}^{-1} \circ \widetilde{Q}_{Y, k_0}$ on
   $H^{2r}_{\et}(\XXX_{\bar{s}}, \QQ_\ell(r))$, where
-  $\widetilde{Q}_{Y, s} = \sum_j \Gamma_{j, s}^t \circ Q_{Y_j, s} \circ \Gamma_{j, s}$;
-  \item Because $T_s$ is algebraic over~$s$, it preserves the algebraic subspace
-  $A^r_{\homrel}(\XXX_s)_\QQ$ (and hence $A^r_{\homrel}(\XXX_s)_\RR$);
+  $\widetilde{Q}_{Y, k_0} = \sum_j \Gamma_{j, k_0}^t \circ Q_{Y_j, k_0} \circ \Gamma_{j, k_0}$;
+  \item Because $T_{k_0}$ is algebraic over~$k_0$, it preserves the algebraic subspace
+  $A^r_{\homrel}(\XXX_{k_0})_\QQ$ (and hence $A^r_{\homrel}(\XXX_{k_0})_\RR$);
   \item By the Artin comparison isomorphism $H^{2r}(\XXX_\CC, \QQ) \otimes_\QQ \QQ_\ell \cong
   H^{2r}_{\et}(\XXX_{\bar{\eta}}, \QQ_\ell) \xrightarrow{\sim}
-  H^{2r}_{\et}(\XXX_{\bar{s}}, \QQ_\ell)$, the operator $T_s$ satisfies the exact same
-  rational polynomial identity $m(T_s) = 0$ on $H^{2r}_{\et}(\XXX_{\bar{s}}, \QQ_\ell(r))$,
-  hence on $A^r_{\homrel}(\XXX_s)_\RR$;
-  \item $T_s$ is $Q_{X, s}$-self-adjoint: $Q_{X, s}(T_s x, y) = \widetilde{Q}_{Y, s}(x, y)
-  = Q_{X, s}(x, T_s y)$, hence every real polynomial $P(T_s)$ is also $Q_{X, s}$-self-adjoint
-  and commutes with $T_s$.
+  H^{2r}_{\et}(\XXX_{\bar{s}}, \QQ_\ell)$, the operator $T_{k_0}$ satisfies the exact same
+  rational polynomial identity $m(T_{k_0}) = 0$ on $H^{2r}_{\et}(\XXX_{\bar{s}}, \QQ_\ell(r))$,
+  hence on $A^r_{\homrel}(\XXX_{k_0})_\RR$;
+  \item $T_{k_0}$ is $Q_{X, k_0}$-self-adjoint: $Q_{X, k_0}(T_{k_0} x, y) =
+  \widetilde{Q}_{Y, k_0}(x, y) = Q_{X, k_0}(x, T_{k_0} y)$, hence every real polynomial
+  $P(T_{k_0})$ is also $Q_{X, k_0}$-self-adjoint and commutes with $T_{k_0}$.
 \end{enumerate}
-Since $m(T_s) = 0$, the congruence~\eqref{eq:poly-inv-sqrt} yields the operator identity
+Since $m(T_{k_0}) = 0$, the congruence~\eqref{eq:poly-inv-sqrt} yields the operator identity
 \[
-  T_s \circ P(T_s)^2 \;=\; \id \qquad\text{on } A^r_{\homrel}(\XXX_s)_\RR.
+  T_{k_0} \circ P(T_{k_0})^2 \;=\; \id \qquad\text{on } A^r_{\homrel}(\XXX_{k_0})_\RR.
 \]
-Now let $0 \neq z \in A^r_{\homrel}(\XXX_s)_\RR$, and set $w := P(T_s)(z) \in
-A^r_{\homrel}(\XXX_s)_\RR$. Then $w \neq 0$ (since $T_s P(T_s)(w) = z \neq 0$), so by
-injectivity of $\Gamma_s$, at least one component $\Gamma_{j, s}(w) \in
-A^{r - c_j}_{\homrel}(\YYY_{j, s})_\RR$ is nonzero. Using $Q_{X, s}$-self-adjointness of
-$P(T_s)$ and commutation of $T_s$ with $P(T_s)$, we compute:
+Now let $0 \neq z \in A^r_{\homrel}(\XXX_{k_0})_\RR$, and set $w := P(T_{k_0})(z) \in
+A^r_{\homrel}(\XXX_{k_0})_\RR$. Then $w \neq 0$ (since $T_{k_0} P(T_{k_0})(w) = z \neq 0$), so
+by injectivity of $\Gamma_{k_0}$, at least one component $\Gamma_{j, k_0}(w) \in
+A^{r - c_j}_{\homrel}(\YYY_{j, k_0})_\RR$ is nonzero. Using $Q_{X, k_0}$-self-adjointness of
+$P(T_{k_0})$ and commutation of $T_{k_0}$ with $P(T_{k_0})$, we compute:
 \begin{align*}
-  Q_{X, s}(z, z)
-  &\;=\; Q_{X, s}\bigl(T_s P(T_s)^2 z,\, z\bigr)
-  \;=\; Q_{X, s}\bigl(P(T_s) T_s P(T_s) z,\, z\bigr) \\
-  &\;=\; Q_{X, s}\bigl(T_s P(T_s) z,\, P(T_s) z\bigr)
-  \;=\; Q_{X, s}(T_s w, w) \\
-  &\;=\; \widetilde{Q}_{Y, s}(w, w)
-  \;=\; \sum_{j=1}^N Q_{Y_j, s}\bigl(\Gamma_{j, s}(w),\, \Gamma_{j, s}(w)\bigr) \;>\; 0,
+  Q_{X, k_0}(z, z)
+  &\;=\; Q_{X, k_0}\bigl(T_{k_0} P(T_{k_0})^2 z,\, z\bigr)
+  \;=\; Q_{X, k_0}\bigl(P(T_{k_0}) T_{k_0} P(T_{k_0}) z,\, z\bigr) \\
+  &\;=\; Q_{X, k_0}\bigl(T_{k_0} P(T_{k_0}) z,\, P(T_{k_0}) z\bigr)
+  \;=\; Q_{X, k_0}(T_{k_0} w, w) \\
+  &\;=\; \widetilde{Q}_{Y, k_0}(w, w)
+  \;=\; \sum_{j=1}^N Q_{Y_j, k_0}\bigl(\Gamma_{j, k_0}(w),\, \Gamma_{j, k_0}(w)\bigr) \;>\; 0,
 \end{align*}
-because each $Q_{Y_j, s}$ is strictly positive definite on $A^{r - c_j}_{\homrel}(\YYY_{j, s})_\RR$
-by hypothesis. This proves $\Hdg_{\homrel}(\XXX_s, \LLL_{X, s})$ in every codimension
-$0 \le r \le d/2$.
+because each $Q_{Y_j, k_0}$ is strictly positive definite on
+$A^{r - c_j}_{\homrel}(\YYY_{j, k_0})_\RR$ by the geometric-special-fiber hypothesis
+$\Hdg_{\homrel}(\YYY_{j, \bar{s}}, \LLL_{Y_j, \bar{s}})$ (and isometric restriction to
+$k_0 = s'$). This proves $\Hdg_{\homrel}(\XXX_{\bar{s}}, \LLL_{X, \bar{s}})$ and
+$\Hdg_{\homrel}(\XXX_{s'}, \LLL_{X, s'})$ in every codimension $0 \le r \le d/2$.
 
-\emph{Step 5 (Conclusion, $D(\XXX_s, \ell)$, and scope of polarizations):}
-Having proved $B(\XXX_s)$ and $\Hdg_{\homrel}(\XXX_s, \LLL_{X, s})$ in every codimension
-$0 \le r \le d/2$, Grothendieck's classical implication $B + \Hdg_{\homrel} \implies D$
-(exact same argument as in Proposition~\ref{prop:ab-arbitrary-field}) yields
-$D(\XXX_s, \ell)$ immediately. Applying the same proof to any other ample divisor~$L$ on
-$\XXX_s$ that is compatibly liftable in the sense of Theorem~\ref{thm:engine2} \textup{(}i.e.\
-lifts to a relative ample divisor on a smooth projective model over a mixed-characteristic DVR
-satisfying the split-motive hypotheses of Theorem~\ref{thm:engine2}\textup{)} gives
-$\Hdg_{\homrel}(\XXX_s, L)$ for every compatibly liftable ample polarization~$L$ \textup{(}and
-descends from $s'$ to $s$ by isometric injectivity of
-$P^r_{\homrel}(\XXX_s, L)_\QQ \hookrightarrow P^r_{\homrel}(\XXX_{s'}, L)_\QQ$\textup{)}.
+\emph{Step 5 (Descent to~$s$, $D(\XXX_s, \ell)$, and scope of polarizations):}
+Since $L_{X, s} = \LLL_{X, s}$ is defined over~$s$, the Hard Lefschetz inverse
+$\Lambda_{X, s}$ is uniquely determined on $H^*_{\et}(\XXX_{\bar{s}}, \QQ_\ell)$ and hence
+$\Gal(s^{\mathrm{sep}}/s)$-invariant; descending the $s'$-rational representative
+$\spmap(\Lambda_{X, \eta})$ from the finite extension $s'/s$ to~$s$ by the exact
+Galois/inseparable averaging formula of Proposition~\ref{prop:engine1-arbitrary} yields
+$B(\XXX_s)$. Isometric injectivity of
+$P^r_{\homrel}(\XXX_s, \LLL_{X, s})_\QQ \hookrightarrow
+P^r_{\homrel}(\XXX_{\bar{s}}, \LLL_{X, \bar{s}})_\QQ$ descends
+$\Hdg_{\homrel}(\XXX_{\bar{s}}, \LLL_{X, \bar{s}})$ to $\Hdg_{\homrel}(\XXX_s, \LLL_{X, s})$.
+Having proved $B$ and $\Hdg_{\homrel}$ in every codimension $0 \le r \le d/2$ over both~$s$
+and~$\bar{s}$, Grothendieck's classical implication $B + \Hdg_{\homrel} \implies D$
+(exact same argument as in Proposition~\ref{prop:ab-arbitrary-field}) yields $D(\XXX_s, \ell)$
+and $D(\XXX_{\bar{s}}, \ell)$ immediately. Applying the same proof to any other ample
+divisor~$L$ on $\XXX_s$ that is compatibly liftable in the sense of Theorem~\ref{thm:engine2}
+gives $\Hdg_{\homrel}(\XXX_s, L)$ for every compatibly liftable ample polarization~$L$.
 \end{proof}
 
 \begin{remark}[Why arbitrary non-liftable ample divisors require Real Hard Lefschetz]\label{rem:real-hl}
@@ -1585,7 +1623,7 @@ Section~\ref{sec:kummer}), Theorem~\ref{thm:engine2} does yield $\Hdg_{\homrel}$
 \emph{every} ample divisor~$L$.
 \end{remark}
 
-\subsection{Non-Liftable $\varepsilon \to 0^+$ Stability for Products, Bundles, Blow-Ups, and Quotients}\label{subsec:nonliftable-stability}
+\subsection{Non-Liftable \texorpdfstring{$\varepsilon \to 0^+$}{epsilon -> 0+} Stability for Products, Bundles, Blow-Ups, and Quotients}\label{subsec:nonliftable-stability}
 
 Not every smooth projective variety constructed geometrically from abelian-motive varieties in
 positive characteristic admits an obvious characteristic-$0$ lift (for instance, projective
@@ -1829,7 +1867,7 @@ exact rescaled positivity is verified over $\QQ$ via Sylvester minors across $d 
 
 
 % =============================================================================
-\section{Landmark Application I: Generalized Kummer Varieties $\Kum_n(A)$ and $\Hilb^n(A)$}\label{sec:kummer}
+\section{Landmark Application I: Generalized Kummer Varieties \texorpdfstring{$\Kum_n(A)$}{Kum\_n(A)} and \texorpdfstring{$\Hilb^n(A)$}{Hilb\textasciicircum n(A)}}\label{sec:kummer}
 % =============================================================================
 
 We now prove Theorem~\ref{thm:kummer-hilb}. The proof relies on four clean ingredients:
@@ -1840,7 +1878,7 @@ de~Cataldo--Migliorini~\cite{deCataldoMigliorini2002} and
 Fu--Tian--Vial~\cite{FuTianVial2019}. Notably, this completely avoids any reliance on
 characteristic-$p$ decomposition theorems (BBDG) for semismall maps.
 
-\subsection{Exact Smoothness Criterion and Sharpness}\label{subsec:kummer-smooth}
+\subsection{Exact Smoothness Criterion and Sharpness}
 
 \begin{lemma}[Smoothness of $\Hilb^n(\AAA/S)$ and $\Kum_n(\AAA/S)$ over arbitrary bases]\label{lem:kummer-smooth}
 Let $S$ be any scheme and let $\AAA \to S$ be an abelian scheme of relative dimension~$2$.
@@ -1899,7 +1937,7 @@ $\Kum_n(A)$ can fail to be smooth whenever $p \mid (n + 1)$. Thus $p \nmid (n + 
 exact sharp condition for smoothness of $\Kum_n(A)$.
 \end{remark}
 
-\subsection{Norman--Oort Lifting and Specialization of Chow Motives}\label{subsec:kummer-proof}
+\subsection{Norman--Oort Lifting and Specialization of Chow Motives}
 
 \begin{proof}[Proof of Theorem~\ref{thm:kummer-hilb}]
 Let $A/K$ be an abelian surface over an arbitrary field~$K$ of characteristic $p > 0$. By
@@ -2054,7 +2092,7 @@ for varieties with $H^{2r, 0} \neq 0$.
 
 
 % =============================================================================
-\section{Landmark Application II: Moduli Spaces of Stable Vector Bundles $M_C(r, d)$ and $M_C(r, \LLL)$}\label{sec:moduli-bundles}
+\section{Landmark Application II: Moduli Spaces of Stable Vector Bundles \texorpdfstring{$M_C(r, d)$}{M\_C(r, d)} and \texorpdfstring{$M_C(r, \LLL)$}{M\_C(r, L)}}
 % =============================================================================
 
 In this section we prove Theorem~\ref{thm:moduli-bundles}, establishing all four Grothendieck
@@ -2064,7 +2102,7 @@ moduli spaces of stable vector bundles of \emph{arbitrary coprime rank and degre
 smooth projective curve of genus $g \ge 2$, in \emph{every} characteristic $p > 0$---including
 $p = 2, 3$ and the wild divisibility regime $p \mid r$.
 
-\subsection{Smoothness of the Determinant Fibration in Every Characteristic (Including $p \mid r$)}\label{subsec:det-smooth}
+\subsection{Smoothness of the Determinant Fibration in Every Characteristic (Including \texorpdfstring{$p \mid r$}{p | r})}
 
 A potential concern when passing from the full moduli space $M_C(r, d)$ to the
 fixed-determinant moduli space $M_C(r, \LLL) := \det^{-1}(\LLL)$ in characteristic $p \mid r$
@@ -2154,7 +2192,7 @@ is smooth projective over~$R$ of relative dimension
 $\bigl(r^2(g - 1) + 1\bigr) - g = (r^2 - 1)(g - 1)$.
 \end{proof}
 
-\subsection{Arbitrary-Rank Abelian Chow Motive via Hoskins--Pepin Lehalleur, Bondarko, and Fulton Specialization}\label{subsec:moduli-proof}
+\subsection{Arbitrary-Rank Abelian Chow Motive via Hoskins--Pepin Lehalleur, Bondarko, and Fulton Specialization}
 
 We pay special care to the exact literature attribution for arbitrary rank $r \ge 2$:
 del~Ba\~no~\cite{delBano2001} established an explicit Chow-motive decomposition for rank
@@ -2266,7 +2304,7 @@ $M_C(2, \LLL)$ without any $p \neq 2$ restriction.
 
 
 % =============================================================================
-\section{Landmark Application III: Hilbert Schemes of K3 and $p_g = 0$ Surfaces, $X_{2,2}$, Cubic Threefolds, and Geometric Closure}\label{sec:surfaces}
+\section{Landmark Application III: Hilbert Schemes of K3 and \texorpdfstring{$p_g = 0$}{p\_g = 0} Surfaces, \texorpdfstring{$X_{2,2}$}{X\_\{2,2\}}, Cubic Threefolds, and Geometric Closure}\label{sec:surfaces}
 % =============================================================================
 
 In this section we prove Theorems~\ref{thm:surfaces-hilb} and~\ref{thm:ci-cubic-closure},
@@ -2275,7 +2313,7 @@ decomposition, Deligne's K3 lifting theorem, Guletskii--Pedrini's surface-motive
 (under Hypothesis~\textup{(Bloch)}), and classical characteristic-$0$ abelian-motive
 constructions.
 
-\subsection{Abelian-Motive K3 Surfaces and All Their Hilbert Schemes $S^{[n]}$}\label{subsec:k3-hilb}
+\subsection{Abelian-Motive K3 Surfaces and All Their Hilbert Schemes \texorpdfstring{$S^{[n]}$}{S\textasciicircum [n]}}
 
 \begin{proof}[Proof of Theorem~\ref{thm:surfaces-hilb}\textup{(1)}]
 Let $S/K$ be a K3 surface over an arbitrary field~$K$ of characteristic $p > 0$ falling into
@@ -2308,23 +2346,130 @@ the Full Standard-Conjecture and Arithmetic Package for $S$, $S^m$, and $S^{[n]}
 $\Hdg_{\homrel}$ for all compatibly liftable ample divisors in the sense of
 Theorem~\ref{thm:engine2}, and all ample divisors on~$S$).
 
-\emph{Class~\textup{(1)(a)} -- Shioda--Inose K3 surfaces \textup{(}$p \neq 2$, or good
-reductions from characteristic~$0$\textup{)}:} Recall that a Shioda--Inose K3 surface
-$S_{\bar{K}}$ admits a Nikulin involution $\iota$ such that the minimal resolution of
-$S_{\bar{K}}/\iota$ is a Kummer K3 surface $\Kum_1(A_{\bar{K}})$ (with $S_{\bar{K}}$ dominated
-by $\Kum_1(A_{\bar{K}})$ via a rational degree-$2$ map resolving a Nikulin configuration of
-eight disjoint $(-2)$-curves). When $p \neq 2$, the involution $\iota$ is tame, so
-$H^2(S_{\bar{K}}, T_{S_{\bar{K}}})^\iota = 0$ and the $\iota$-equivariant polarized
-deformation space is unobstructed (smooth of dimension~$10$ over $W(\bar{K})$); hence
-$(S_{\bar{K}}, L_S, \iota)$ lifts to a smooth projective K3 scheme $(\SSS, \LLL_S, \tilde{\iota})/R$
-over a mixed-characteristic DVR~$R$ whose generic fiber $\SSS_{\bar{\eta}}$ is a characteristic-$0$
-Shioda--Inose K3 surface associated to an abelian surface $\AAA_{\bar{\eta}}$ (and in
-characteristic $p = 2$, the same holds by hypothesis when $S$ is the good reduction of a
-characteristic-$0$ Shioda--Inose K3 surface). We verify that $\AAA_{\bar{\eta}}$ has
-\emph{good reduction} over a finite extension $R'/R$: passing to a finite extension of~$\eta$
-over which $\AAA_{\bar{\eta}}$ attains semistable reduction, the inertia group acts unipotently
-on $V := H^1_{\et}(\AAA_{\bar{\eta}}, \QQ_\ell)$ ($\dim V = 4$), so every inertia element has
-the form $g = \id + N$ with $N^2 = 0$. Because $\SSS/R$ has good reduction,
+\emph{Class~\textup{(1)(a)} -- Shioda--Inose Kummer-sandwich K3 surfaces \textup{(}$p \neq 2$,
+or good reductions of characteristic-$0$ Shioda--Inose K3 surfaces in any $p > 0$\textup{)}:}
+We treat the two cases cleanly without ever attempting to lift a Nikulin involution or
+Shioda--Inose structure from characteristic~$p$ to characteristic~$0$ \textup{(}noting that
+K3 surfaces with a Nikulin involution occur with generic Picard number~$9$, whereas
+Shioda--Inose surfaces have Picard number at least~$17$~\cite{Morrison1984}\textup{)}.
+
+\emph{Subcase~\textup{(i)}: $p \neq 2$ and $S_{\bar{K}}$ is the minimal resolution of
+$Y/\tau$ for a Nikulin \textup{(}symplectic\textup{)} involution $\tau$ on a Kummer K3 surface
+$Y = \Kum_1(A_{\bar{K}})$ \textup{(}which over $\CC$ is equivalent by
+Morrison~\cite[Theorems~5.7 and~6.3]{Morrison1984} to $S$ admitting a Shioda--Inose
+structure\textup{)}.} Because $p \neq 2$ and $\tau$ is a symplectic involution on the K3
+surface~$Y$, $\tau$ is tame and acts as $-1$ on the tangent space at each fixed point, so its
+fixed locus consists of $8$ isolated points $q_1, \dots, q_8 \in Y(\bar{K})$. Let
+$\sigma : \widetilde{Y} := \Bl_{\{q_1, \dots, q_8\}}(Y) \to Y$ be the blow-up with exceptional
+$(-1)$-curves $F_1, \dots, F_8$; then $\tau$ lifts to an involution $\tilde{\tau}$ on
+$\widetilde{Y}$ whose fixed locus is the smooth divisor $\coprod_{i=1}^8 F_i$, so the quotient
+$\widetilde{Y}/\tilde{\tau}$ is smooth and equals the minimal resolution $S_{\bar{K}}$ of
+$Y/\tau$, with a \emph{finite flat surjective degree-$2$ morphism}
+$\pi_Y : \widetilde{Y} \to S_{\bar{K}}$. Similarly, writing
+$\beta : \widetilde{A} := \Bl_{A_{\bar{K}}[2]}(A_{\bar{K}}) \to A_{\bar{K}}$ for the blow-up
+at the $16$ two-torsion points with exceptional $(-1)$-curves $\widetilde{E}_1, \dots,
+\widetilde{E}_{16}$, the quotient $\rho_A : \widetilde{A} \to Y = \Kum_1(A_{\bar{K}})$ is a
+finite flat surjective degree-$2$ morphism \textup{(}ramified along $\coprod \widetilde{E}_j$,
+with images the $16$ $(-2)$-curves $E_1, \dots, E_{16} \subset Y$\textup{)}.
+
+First, on the special fiber alone, $\frac{1}{2} \Gamma_{\pi_Y} \circ \Gamma_{\pi_Y}^t =
+\id_{h(S_{\bar{K}})}$ and $\frac{1}{2} \Gamma_{\rho_A} \circ \Gamma_{\rho_A}^t = \id_{h(Y)}$
+realize $h(S_{\bar{K}})$ as a direct summand of $h(\widetilde{Y}) \cong h(Y) \oplus
+\one(-1)^{\oplus 8}$ and $h(Y)$ as a direct summand of $h(\widetilde{A}) \cong h(A_{\bar{K}})
+\oplus \one(-1)^{\oplus 16}$; hence $h(S_{\bar{K}}) \in \CHM_{\ab}(\bar{K})_\QQ$ and
+$h(S_{\bar{K}}^m) \in \CHM_{\ab}(\bar{K})_\QQ$ for all $m \ge 1$. For $S_{\bar{K}}^{[n]}$,
+fix an ample divisor $L_S$ on $S_{\bar{K}}$ and choose \emph{any} polarized smooth projective
+lift $(\SSS, \LLL_S)/R$ of $(S_{\bar{K}}, L_S)$ over a mixed-characteristic DVR~$R$
+\textup{(}which exists for every K3 surface by Deligne~\cite{Deligne1981K3}, requiring no
+lifting of $\tau$ or the Shioda--Inose structure\textup{)}. Specializing~\eqref{eq:dm-surface} along~$R$ via Fulton specialization
+gives a split monomorphism $h(S_{\bar{K}}^{[n]}) \hookrightarrow \bigoplus_{\lambda \vdash n}
+h(S_{\bar{K}}^{\ell(\lambda)})(\ell(\lambda) - n)$ in $\CHM(\bar{K})_\QQ$, placing
+$h(S_{\bar{K}}^{[n]}) \in \CHM_{\ab}(\bar{K})_\QQ$. Master Engine~1
+\textup{(}Theorem~\ref{thm:engine1}\textup{)} therefore yields $A, B, C, D$, Kimura
+finite-dimensionality, full Tate on all powers, Frobenius semisimplicity, Milne's formula,
+$D_{\cris}$, Beilinson $\rat = \num$, and Voevodsky smash-nilpotence for $S$, $S^m$, and
+$S^{[n]}$.
+
+Second, we establish $\Hdg_{\homrel}(S_{\bar{K}}^m, \boxplus L_S)$ for every $m \ge 1$ and
+every ample divisor $L_S$ on $S_{\bar{K}}$. Pull $L_S$ back along the finite morphism
+$\pi_Y : \widetilde{Y} \to S_{\bar{K}}$ to the ample divisor
+$H := \pi_Y^*(L_S) = \sigma^*(M) - \sum_{i=1}^8 a_i F_i$ on $\widetilde{Y}$, where
+$M := \sigma_*(H) \in \Pic(Y)$ and $a_i := H \cdot F_i > 0$. For every irreducible curve
+$C \subset Y$ with strict transform $\widetilde{C} \subset \widetilde{Y}$, we have
+$M \cdot C = \sigma^*(M) \cdot \widetilde{C} = H \cdot \widetilde{C} +
+\sum_{i=1}^8 a_i (F_i \cdot \widetilde{C}) > 0$, and
+$M^2 = (\sigma^* M)^2 = H^2 + 2\sum_{i=1}^8 a_i (H \cdot F_i) - \sum_{i=1}^8 a_i^2 =
+H^2 + \sum_{i=1}^8 a_i^2 > 0$; by the Nakai--Moishezon criterion, $M$ is ample on~$Y$.
+Pulling $M$ back along the finite morphism $\rho_A : \widetilde{A} \to Y$ gives the ample
+divisor $H' := \rho_A^*(M) = \beta^*(D_A) - \sum_{j=1}^{16} c_j \widetilde{E}_j$ on
+$\widetilde{A}$, where $D_A := \beta_*(H') \in \Pic(A_{\bar{K}})$ and
+$c_j := H' \cdot \widetilde{E}_j > 0$; the identical Nakai--Moishezon calculation gives
+$D_A \cdot C > 0$ for every curve $C \subset A_{\bar{K}}$ and
+$D_A^2 = (H')^2 + \sum_{j=1}^{16} c_j^2 > 0$, so $D_A$ is ample on $A_{\bar{K}}$. By
+Norman--Oort~\cite[Theorem~2.2]{NormanOort1980}, the polarized abelian surface
+$(A_{\bar{K}}, \phi_{D_A})$ lifts to a polarized abelian scheme $(\AAA, \widetilde{\lambda})/R_1$
+over a complete mixed-characteristic DVR~$R_1$ with residue field~$\bar{K}$. Let
+$\widetilde{D}_A := (\id, \widetilde{\lambda})^* \mathcal{P}_{\AAA/R_1}$ be the pullback of
+the normalized Poincar\'e bundle, which is a $[-1]$-invariant relative ample line bundle on
+$\AAA/R_1$ whose restriction to $A_{\bar{K}}$ has $\NS(A_{\bar{K}})$-class $2 D_A$. Because
+$p \neq 2$ and $R_1$ is complete with algebraically closed residue field~$\bar{K}$, the finite
+\'etale $2$-torsion scheme $\AAA[2]/R_1$ splits into $16$ disjoint sections, yielding the
+blow-up $\tilde{\beta} : \Bl_{\AAA[2]}(\AAA) \to \AAA$ and the smooth projective Kummer lift
+$\YYY := \Kum_1(\AAA/R_1)$ with $16$ relative exceptional divisors
+$\mathcal{E}_1, \dots, \mathcal{E}_{16}$ lifting $E_1, \dots, E_{16}$ and quotient morphism
+$\tilde{\rho} : \Bl_{\AAA[2]}(\AAA) \to \YYY$. The relative line bundle
+$\mathcal{M}_4 := \operatorname{Nm}_{\tilde{\rho}}(\tilde{\beta}^* \widetilde{D}_A)
+- \sum_{j=1}^{16} 2 c_j \mathcal{E}_j$ on $\YYY/R_1$ satisfies
+$\rho_A^*(\mathcal{M}_4|_Y) = 4\beta^*(D_A) - \sum_{j=1}^{16} 4 c_j \widetilde{E}_j = 4 H'
+= \rho_A^*(4 M)$ in $\NS(\widetilde{A})$ \textup{(}as $\rho_A^*(E_j) = 2\widetilde{E}_j$ and
+$\rho_A^*\operatorname{Nm}_{\rho_A}(\beta^*(\widetilde{D}_A|_{A_{\bar{K}}})) = 4\beta^*(D_A)$
+in $\NS(\widetilde{A})$\textup{)}, hence $\mathcal{M}_4|_Y = 4 M$ in $\Pic(Y) = \NS(Y)$. By
+smoothness of $\YYY/R_1$ and Hensel's lemma, lift the $8$ distinct points
+$q_1, \dots, q_8 \in Y(\bar{K})$ to $8$ disjoint sections
+$\tilde{q}_1, \dots, \tilde{q}_8 : \Spec(R_1) \to \YYY$ and form the smooth projective blow-up
+$\tilde{\sigma} : \widetilde{\YYY} := \Bl_{\{\tilde{q}_1, \dots, \tilde{q}_8\}}(\YYY) \to \YYY$
+with relative exceptional divisors $\mathcal{F}_1, \dots, \mathcal{F}_8$. The relative line
+bundle $\widetilde{\LLL}_4 := \tilde{\sigma}^*(\mathcal{M}_4) - \sum_{i=1}^8 4 a_i \mathcal{F}_i$
+on $\widetilde{\YYY}/R_1$ restricts on the closed fiber $\widetilde{Y}$ to $4\pi_Y^*(L_S)$,
+which is ample; by openness of ampleness~\cite[Th\'eor\`eme~4.7.1]{EGAIII1}, $\widetilde{\LLL}_4$
+is relatively ample on $\widetilde{\YYY}/R_1$. Over $\bar{\eta}_1$,
+$h(\widetilde{\YYY}_{\bar{\eta}_1}) \cong h(\Kum_1(\AAA_{\bar{\eta}_1})) \oplus
+\one(-1)^{\oplus 8} \hookrightarrow h(\AAA_{\bar{\eta}_1}) \oplus \one(-1)^{\oplus 24}$, so
+for every $m \ge 1$ the product $(\widetilde{\YYY}^m, \boxplus \widetilde{\LLL}_4)/R_1$
+embeds as a split Chow-motive direct summand into Tate twists of powers of the good-reduction
+abelian scheme $\AAA/R_1$. Theorem~\ref{thm:engine2} therefore yields
+$\Hdg_{\homrel}(\widetilde{Y}^m, \boxplus 4\pi_Y^*(L_S))$, hence
+$\Hdg_{\homrel}(\widetilde{Y}^m, \boxplus \pi_Y^*(L_S))$, and applying
+Proposition~\ref{prop:nonliftable-stability}\textup{(2)} to the finite surjective morphism
+$\pi_Y^m : \widetilde{Y}^m \to S_{\bar{K}}^m$ yields
+$\Hdg_{\homrel}(S_{\bar{K}}^m, \boxplus L_S)$ for every $m \ge 1$ and every ample~$L_S$ on
+$S_{\bar{K}}$.
+
+Third, for any polarized Deligne lift $(\SSS, \LLL_S)/R$ of $(S_{\bar{K}}, L_S)$ \textup{(}with
+no Shioda--Inose hypothesis on $\SSS_\eta$\textup{)} and any ample divisor~$L$ on
+$S_{\bar{K}}^{[n]}$ lifting to a relative ample divisor $\LLL_X$ on $\SSS^{[n]}/R$, apply
+Theorem~\ref{thm:engine2} to $(\SSS^{[n]}, \LLL_X)/R$ with targets
+$\YYY_\lambda := (\SSS^{\ell(\lambda)}, \boxplus \LLL_S)/R$ via~\eqref{eq:dm-surface}: on the
+characteristic-$0$ generic fiber $\bar{\eta}$, $B(\SSS_{\bar{\eta}}^{[n]})$ holds
+unconditionally by Charles--Markman~\cite[Theorem~1.1]{CharlesMarkman2013} and
+$B(\SSS_{\bar{\eta}}^{\ell(\lambda)})$ holds for every surface power; on the geometric special
+fiber $\bar{K}$, each $S_{\bar{K}}^{\ell(\lambda)}$ satisfies $B$ \textup{(}by Master Engine~1
+above\textup{)} and $\Hdg_{\homrel}(S_{\bar{K}}^{\ell(\lambda)}, \boxplus L_S)$ \textup{(}just
+proved\textup{)}. Hence Theorem~\ref{thm:engine2} gives $\Hdg_{\homrel}(S_{\bar{K}}^{[n]}, L)$
+for every compatibly liftable ample divisor~$L$ \textup{(}and similarly, applying
+Theorem~\ref{thm:engine2} to $(\SSS^m, \LLL)/R$ with target $(\SSS^m, \boxplus \LLL_S)/R$ via
+$\Gamma_\eta = \id$ gives $\Hdg_{\homrel}(S_{\bar{K}}^m, L)$ for every ample divisor~$L$
+lifting to $\SSS^m/R$\textup{)}.
+
+\emph{Subcase~\textup{(ii)}: $S$ is the good reduction modulo~$p$ of a characteristic-$0$
+Shioda--Inose K3 surface $\SSS_\eta$ over a mixed-characteristic DVR~$R$ \textup{(}any
+$p > 0$, including $p = 2$\textup{)}.} Here the generic fiber $\SSS_{\bar{\eta}}$ is already
+a characteristic-$0$ Shioda--Inose K3 surface associated to an abelian surface
+$\AAA_{\bar{\eta}}$. We verify that $\AAA_{\bar{\eta}}$ has \emph{good reduction} over a
+finite extension $R'/R$: passing to a finite extension of~$\eta$ over which $\AAA_{\bar{\eta}}$
+attains semistable reduction, the inertia group acts unipotently on
+$V := H^1_{\et}(\AAA_{\bar{\eta}}, \QQ_\ell)$ ($\dim V = 4$), so every inertia element has the
+form $g = \id + N$ with $N^2 = 0$. Because $\SSS/R$ has good reduction,
 $H^2_{\et}(\SSS_{\bar{\eta}}, \QQ_\ell)$ is unramified at~$s$, and the Shioda--Inose
 correspondence identifies the transcendental parts (and hence all of
 $H^2_{\et}(\AAA_{\bar{\eta}}, \QQ_\ell) \cong \bigwedge^2 V$ up to algebraic classes, which
@@ -2333,11 +2478,14 @@ $\bigwedge^2 V$. Since $\dim V = 4$, an endomorphism $N$ with $N^2 = 0$ and
 $(\id + N) \wedge (\id + N) = \id$ on $\bigwedge^2 V$ must satisfy $N = 0$ (if $N v \neq 0$,
 choose $w \in \ker N$ linearly independent from $N v$; then $(v + N v) \wedge w = v \wedge w
 + N v \wedge w \neq v \wedge w$). By the N\'eron--Ogg--Shafarevich criterion, $\AAA_{\bar{\eta}}$
-extends to a good-reduction abelian scheme $\AAA/R'$. Because $h(\SSS_{\bar{\eta}}) \cong
-h(\Kum_1(\AAA_{\bar{\eta}})) \in \CHM_{\ab}(\bar{\eta})_\QQ$, substituting
-into~\eqref{eq:dm-surface} and applying Fulton specialization together with
-Theorems~\ref{thm:engine1} and~\ref{thm:engine2} yields the Full Standard-Conjecture and
-Arithmetic Package for $S$, $S^m$, and $S^{[n]}$.
+extends to a good-reduction abelian scheme $\AAA/R'$. Because $\SSS_{\bar{\eta}}$ admits a
+Kummer sandwich from $\Kum_1(\AAA_{\bar{\eta}})$~\cite[Theorems~5.7 and~6.3]{Morrison1984},
+$h(\SSS_{\bar{\eta}})$ is a direct summand of
+$h(\Bl_{8\text{ pts}}(\Kum_1(\AAA_{\bar{\eta}}))) \hookrightarrow h(\AAA_{\bar{\eta}}) \oplus
+\one(-1)^{\oplus 24}$ in $\CHM_{\ab}(\bar{\eta})_\QQ$; substituting into~\eqref{eq:dm-surface}
+and applying Fulton specialization together with Theorems~\ref{thm:engine1}
+and~\ref{thm:engine2} yields the Full Standard-Conjecture and Arithmetic Package for $S$, $S^m$,
+and $S^{[n]}$.
 
 \emph{Class~\textup{(1)(b)} and unirational Class~\textup{(1)(a)} -- Supersingular K3 surfaces
 in ALL characteristics $p > 0$:} Let $S/K$ be an arbitrary supersingular K3 surface (i.e.\
@@ -2383,9 +2531,11 @@ supersingular K3 surface (including Artin invariant $\sigma = 10$ in odd~$p$).
 
 Furthermore, whenever $S_{\bar{K}}$ is \emph{unirational}---which is proved unconditionally for
 all supersingular K3 surfaces in $p = 2$ by Rudakov--Shafarevich~\cite{RudakovShafarevich1978},
-for Artin invariant $\sigma \le 6$ in $p = 3$, and for $\sigma \le 9$ in $p \ge 5$ (noting that
-Bragg--Lieblich~\cite{BraggLieblich2022} found a counterexample to a key lemma in
-Liedtke~\cite{Liedtke2015}, leaving $\sigma = 10$ in odd~$p$ open)---$S_{\bar{K}}$ is dominated
+and for all supersingular K3 surfaces of Artin invariant $\sigma \le 9$ in odd characteristic
+\textup{(}in particular, $\sigma \le 6$ for $p = 3$ and $\sigma \le 9$ for $p \ge 5$\textup{)}
+by Haitao Zou~\cite[Theorem~A]{Zou26} \textup{(}resolving the gap in the earlier argument of
+Liedtke~\cite{Liedtke2015} identified by Bragg--Lieblich~\cite{BraggLieblich2022}, while
+$\sigma = 10$ in odd~$p$ remains open\textup{)}---$S_{\bar{K}}$ is dominated
 by a rational surface, whence $\CH_0(S_{\bar{K}})^0 = 0$ and the \emph{Chow} motive splits as
 $h(S_{\bar{K}}) \cong \one \oplus \one(-1)^{\oplus 22} \oplus \one(-2) \in \CHM_{\ab}(\bar{K})_\QQ$.
 Fulton specialization of~\eqref{eq:dm-surface} then places $h(S_{\bar{K}}^{[n]})$ in
@@ -2427,7 +2577,7 @@ $\CHM(\bar{\eta})_\QQ$ and Theorem~\ref{thm:engine1} adds Kimura finiteness and 
 $\rat = \num$ / Voevodsky smash-nilpotence).
 \end{proof}
 
-\subsection{Good Reductions of All $p_g = 0$ Complex Surfaces and Their Hilbert Schemes $S^{[n]}$}\label{subsec:pg0-surfaces}
+\subsection{Good Reductions of All \texorpdfstring{$p_g = 0$}{p\_g = 0} Complex Surfaces and Their Hilbert Schemes \texorpdfstring{$S^{[n]}$}{S\textasciicircum [n]}}
 
 \begin{proof}[Proof of Theorem~\ref{thm:surfaces-hilb}\textup{(2)}]
 Let $\SSS/R$ be a smooth projective relative surface over a mixed-characteristic discrete
@@ -2474,7 +2624,7 @@ yields the Full Standard-Conjecture and Arithmetic Package for $S$, $S^m$, and $
 Theorem~\ref{thm:engine2}, and all ample~$L$ on~$S$).
 \end{proof}
 
-\subsection{Complete Intersections $X_{2,2} \subset \PP^{2g+1}$, Cubic Threefolds, $F(X_3)^{[n]}$, and Geometric Closure}\label{subsec:ci-cubic}
+\subsection{Complete Intersections \texorpdfstring{$X_{2,2} \subset \PP^{2g+1}$}{X\_\{2,2\} in P\textasciicircum \{2g+1\}}, Cubic Threefolds, \texorpdfstring{$F(X_3)^{[n]}$}{F(X\_3)\textasciicircum [n]}, and Geometric Closure}
 
 \begin{proof}[Proof of Theorem~\ref{thm:ci-cubic-closure}]
 \emph{Part~\textup{(1)} (Complete intersections of two quadrics $X_{2,2} \subset \PP^{2g+1}_K$,
@@ -2598,7 +2748,9 @@ breakthroughs.
   $\mathrm{OG}_6$, and $\mathrm{OG}_{10}$. Moreover, even within
   Theorem~\ref{thm:surfaces-hilb}\textup{(1)}: \textup{(i)} unirationality (and hence
   Chow-level Kimura finiteness and Beilinson $\rat = \num$) remains open for supersingular K3
-  surfaces of Artin invariant $\sigma = 10$ in odd characteristic (Bragg--Lieblich~\cite{BraggLieblich2022});
+  surfaces of Artin invariant $\sigma = 10$ in odd characteristic \textup{(}after
+  Bragg--Lieblich~\cite{BraggLieblich2022} identified a gap in~\cite{Liedtke2015} and
+  Haitao Zou~\cite[Theorem~A]{Zou26} settled all $\sigma \le 9$\textup{)};
   and \textup{(ii)} under Hypothesis~\textup{(KSQuad)}, homological algebraicity of the
   Kuga--Satake correspondence does not formally rule out a phantom Chow-motive summand without
   independent Kimura finiteness of $h(\SSS_{\bar{\eta}})$. (For neat K3 surfaces, Andy
@@ -2659,14 +2811,14 @@ breakthroughs.
 
 
 % =============================================================================
-\section{Companion Computational and Formal Verification}\label{sec:verification}
+\section{Companion Computational and Formal Verification}
 % =============================================================================
 
 To certify every algebraic sign identity, spectral-transfer inequality, Frobenius-nilpotence
 step, and geometric dimension/smoothness guard independently of human proofreading, this paper
 is accompanied by two deterministic, dependency-free verification suites.
 
-\subsection{Pure Standard-Library Python Verification Suite}\label{subsec:python-verify}
+\subsection{Pure Standard-Library Python Verification Suite}
 The script \texttt{anc/verify\_std\_conj\_abelian.py} uses only the Python standard library
 (\texttt{math}, \texttt{fractions}, \texttt{functools}) and executes $5{,}283$ deterministic
 checks with $0$ failures across seven modules (Table~\ref{tab:python-checks}):
@@ -2722,7 +2874,7 @@ checks with $0$ failures across seven modules (Table~\ref{tab:python-checks}):
 \centering
 \caption{Module-by-module summary of \texttt{anc/verify\_std\_conj\_abelian.py} ($5{,}283$ checks, $0$ failures).}
 \label{tab:python-checks}
-\small
+\resizebox{0.88\textwidth}{!}{%
 \begin{tabular}{@{}lr@{}}
 \toprule
 Verification Module & Passed Checks \\
@@ -2737,10 +2889,11 @@ Verification Module & Passed Checks \\
 \midrule
 \textbf{Total (0 failures)} & $\mathbf{5{,}283}$ \\
 \bottomrule
-\end{tabular}
+\end{tabular}%
+}
 \end{table}
 
-\subsection{Zero-Import Core Lean~4.33.1 Formalization}\label{subsec:lean-verify}
+\subsection{Zero-Import Core Lean~4.33.1 Formalization}
 The standalone file \texttt{lean/StdConjAbelianMotives.lean} (with toolchain pinned to
 \texttt{leanprover/lean4:v4.33.1} in \texttt{lean/lean-toolchain}) compiles cleanly under
 \texttt{lean StdConjAbelianMotives.lean} with zero external imports, zero \texttt{sorry}, zero
@@ -2752,6 +2905,7 @@ principles, while Sections~5--6 formalize the abstract implication graph (\textt
 faithfully separating \texttt{InAbMot} vs.\ \texttt{HomAbMot}, \texttt{ConjHdgLift} vs.\
 \texttt{ConjHdgAll}, and the \texttt{KunnethSurj} exotic-cycle guard on products) and exact
 geometric smoothness/dimension guards:
+{\sloppy
 \begin{itemize}
   \item \emph{Section~1 (Field, Ordered-Field, and Linear-Map Foundations):} Algebraic laws,
   invertibility of nonzero powers, and eigenvector iteration \texttt{LinMap.iter\_eigenvector}.
@@ -2782,7 +2936,7 @@ geometric smoothness/dimension guards:
   \texttt{dim\_moduli\_det\_fibration}, \texttt{moduli\_fixed\_det\_from\_full},
   \texttt{surface\_hilb\_full\_package}, \texttt{surface\_hilb\_homological\_package}, and
   \texttt{fulton\_specialization\_engine}.
-\end{itemize}
+\end{itemize}\par}
 
 
 % =============================================================================
@@ -3064,6 +3218,11 @@ J.~S.~Milne,
 \emph{On the Hodge, Tate, and standard conjectures for abelian varieties},
 Expository note, November~2026, \url{https://www.jmilne.org/math/}.
 
+\bibitem{Morrison1984}
+D.~R.~Morrison,
+\emph{On K3 surfaces with large Picard number},
+Invent.\ Math.\ \textbf{75} (1984), no.~1, 105--121.
+
 \bibitem{Murre1972}
 J.~P.~Murre,
 \emph{Algebraic equivalence modulo rational equivalence on a cubic threefold},
@@ -3160,6 +3319,11 @@ D.~Zagier,
 formula},
 in \emph{Proceedings of the Hirzebruch 65 Conference on Algebraic Geometry} (Ramat Gan, 1993),
 Israel Math.\ Conf.\ Proc., vol.~9, Bar-Ilan Univ., Ramat Gan, 1996, pp.~445--462.
+
+\bibitem{Zou26}
+H.~Zou,
+\emph{Rational multisections and unirationality of supersingular K3 surfaces},
+Preprint, November~2026, \texttt{arXiv:2611.26115}.
 
 \end{thebibliography}
 
